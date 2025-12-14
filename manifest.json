@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Auto-Form",
+  "version": "1.0.0",
+  "description": "Automatically fill and submit forms",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "index.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://demoqa.com/*"],
+      "js": ["src/content.ts"]
+    }
+  ],
+  "host_permissions": ["https://demoqa.com/*"]
+}
